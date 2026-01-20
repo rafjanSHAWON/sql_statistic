@@ -2,7 +2,7 @@
 
 ## Overview
 This project contains SQL scripts for data discovery,
-data quality checks, and sales analysis.
+data quality checks, and sales analysis using statistics.
 
 ## Tools
 - PostgreSQL
